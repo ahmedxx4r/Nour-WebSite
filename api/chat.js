@@ -52,7 +52,7 @@ module.exports = async function handler(req, res) {
         model: process.env.OPENAI_MODEL || 'gpt-4o-mini',
         temperature: 0.7,
         max_tokens: 350,
-        messages: [{ role: 'system', content: SYSTEM }, ...messages],
+        messages: [{ role: 'system', content: SYSTEM }, ...messages, { role: 'system', content: /[\u0600-\u06FF]/.test(messages[messages.length - 1].content) ? 'Reply now in Egyptian colloquial Arabic.' : 'Reply now in English only, not Arabic.' }],
       }),
     });
     const data = await r.json();
