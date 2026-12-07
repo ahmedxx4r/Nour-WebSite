@@ -36,3 +36,14 @@ function setText(el,text){
   });
   messages.scrollTop=messages.scrollHeight;
 }
+
+
+/* Meta pixel (Nexlova) */
+(function () {
+  if (window.__nexlovaMetaPixel) return;
+  window.__nexlovaMetaPixel = 1;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = '/meta-track.js';
+  (document.head || document.documentElement).appendChild(s);
+})();
