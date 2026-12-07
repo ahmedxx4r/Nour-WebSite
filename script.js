@@ -4,7 +4,7 @@ const messages=document.getElementById('messages');
 const isArabic=document.documentElement.lang==='ar';
 const history=[];
 let busy=false;
-const WA='https://wa.me/201036951601';
+const WA='https://wa.me/201153620095';
 const errText=isArabic?'حصلت مشكلة صغيرة عندي 😅 كلمنا على واتساب وهنرد عليك فورًا: '+WA:'Something went wrong on my side 😅 Message us on WhatsApp and we will reply right away: '+WA;
 if(form&&input&&messages){form.addEventListener('submit',async event=>{
   event.preventDefault();
